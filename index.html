@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Capital Community Radio 101.7FM Music Quiz</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <section id="welcome-screen" class="screen active">
+      <div class="header">
+        <img src="images/capital_community_radio_logo.png" class="logo">
+        <h1>Capital Community Radio 101.7FM</h1>
+        <h2>Expo Music Quiz</h2>
+      </div>
+
+      <div class="card">
+        <p>Please enter your details to begin.</p>
+        <label>Name<br><input type="text" id="player-name"></label>
+        <label>Email<br><input type="email" id="player-email"></label>
+        <label>Phone (optional)<br><input type="tel" id="player-phone"></label>
+        <label class="checkbox-row">
+          <input type="checkbox" id="player-consent"> I'd like to receive updates
+        </label>
+        <button id="start-quiz-btn">Start Quiz</button>
+      </div>
+    </section>
+
+    <section id="quiz-screen" class="screen">
+      <div class="header small">
+        <img src="images/capital_community_radio_logo.png" class="logo small">
+        <div>
+          <h1>Music Quiz</h1>
+          <p id="progress-text"></p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 id="question-text"></h2>
+        <div id="media-container"></div>
+        <div id="options-container" class="options"></div>
+        <button id="next-question-btn" disabled>Next</button>
+      </div>
+    </section>
+
+    <section id="results-screen" class="screen">
+      <div class="header">
+        <img src="images/capital_community_radio_logo.png" class="logo">
+        <h1>Quiz Results</h1>
+      </div>
+
+      <div class="card">
+        <h2 id="score-text"></h2>
+        <p id="summary-text"></p>
+        <h3>Correct Answers</h3>
+        <ul id="answers-list"></ul>
+        <button id="restart-btn">Play Again</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="quiz.js"></script>
+</body>
+</html>
